@@ -4,7 +4,7 @@
  * Admin Options: CHECK BALANCE (Multi-Password Auto-Try), FORGET PASSWORD, FIRE BALANCE (OTP Login -> Balance), SEND OTP (Continuous Live OTP Listener)
  */
 
-define('BOT_TOKEN', '9280416099:AAHhSfu4jnb1-V730j_mOSTG_WFgTHDZyac');
+define('BOT_TOKEN', '9280416099:AAHihOj6_0wdsQJEQVe_VQLYh3FPL9R9o2o');
 define('API_BASE', 'https://api.telegram.org/bot' . BOT_TOKEN . '/');
 define('WELCOME_IMAGE_URL', '');
 
